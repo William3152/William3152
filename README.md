@@ -8,8 +8,8 @@ Welcome to my GitHub profile! I'm a Game Programmer with a primary interest in g
 ## About Me
 
 - Name: William Wijaya
-- Location: Jakarta
-- Occupation: College Student
+- Location: Bangka Belitung, Indonesia
+- Occupation: Digital Asset Trade Specialist
 - Main Interests: Video Game
 
 ## Languages and Tools
